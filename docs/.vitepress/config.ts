@@ -3,14 +3,17 @@ import { withMermaid } from 'vitepress-plugin-mermaid'
 
 export default withMermaid(
   defineConfig({
-    title: 'Server-less',
+    title: 'server-less',
     description: 'Write less server code - composable derive macros for Rust',
     base: '/server-less/',
+
+    srcExclude: ['**/CLAUDE.md'],
 
     themeConfig: {
       nav: [
         { text: 'Home', link: '/' },
         { text: 'Tutorials', link: '/tutorials/rest-api' },
+        { text: 'rhi', link: 'https://docs.rhi.zone/' },
       ],
 
       sidebar: {
@@ -58,6 +61,11 @@ export default withMermaid(
 
       search: {
         provider: 'local'
+      },
+
+      editLink: {
+        pattern: 'https://github.com/rhi-zone/server-less/edit/master/docs/:path',
+        text: 'Edit this page on GitHub'
       },
     },
 
