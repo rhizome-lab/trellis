@@ -174,6 +174,10 @@ SERVER_LESS_DEBUG=1 cargo build  # Print generated macro output to stderr
 
 If a tool appears missing, you are outside `nix develop`. Do not assume the tool is unavailable to the project.
 
+After creating a new worktree, run `scripts/setup-worktree-target.sh` (mac/linux) or
+`scripts/setup-worktree-target.ps1` (windows) once to share the build cache across
+worktrees.
+
 ## Part of RHI
 
 Server-less is part of the [RHI](https://rhi.zone/) ecosystem.
