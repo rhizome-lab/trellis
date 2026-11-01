@@ -1,5 +1,5 @@
 {
-  "name": "trellis-docs",
+  "name": "server-less-docs",
   "type": "module",
   "private": true,
   "scripts": {

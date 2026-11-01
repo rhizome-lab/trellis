@@ -136,9 +136,8 @@ Read more: [Impl-First Design](/design/impl-first)
 Server-less is part of the [RHI](https://rhi.zone/) ecosystem - tools for building composable systems.
 
 Related projects:
-- **Lotus** - Object store (uses Server-less for server setup)
-- **Spore** - Lua runtime with LLM integration
-- **Hypha** - Async runtime primitives
+- **moonlet** - Lua runtime with plugin system
+- **interconnect** - Connective substrate for authoritative rooms
 
 ## Getting Started
 
