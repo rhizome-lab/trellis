@@ -100,7 +100,7 @@ ignored.**
 
 ---
 
-## 2. The capability catalogue
+## 2. The capability catalog
 
 Every capability the `#[cli]` macro exposes, classified. Sources: `CliArgs` parse
 (`cli.rs:162-300`), the method-attr probes (`cli.rs:308-510`), and `parse_param_attrs`
@@ -233,7 +233,7 @@ Low severity (rare shape), but it is the same class.
 
 ## 4. Why "name-referenced" is the bar, and the invariant
 
-The catalogue shows a clean split. **Macro-terminated** capabilities have *no* defect
+The catalog shows a clean split. **Macro-terminated** capabilities have *no* defect
 surface. **Name-referenced** capabilities (`display_with`, `defaults`, mounts) push the
 "did you supply the sink?" question onto the *compiler*: the sink is named in the source,
 so its absence or wrong shape is `E0277`/`E0599`/arity error — loud, not silent. The

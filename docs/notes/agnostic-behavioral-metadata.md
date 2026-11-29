@@ -66,9 +66,9 @@ method as a Query (vs. Mutation) by name prefix:
 - Mutation: everything else
 
 The HTTP and GraphQL heuristics are maintained separately and have diverged: the GraphQL
-version recognises `count_`, `exists_`, `is_`, `has_` as safe but the HTTP version does
+version recognizes `count_`, `exists_`, `is_`, `has_` as safe but the HTTP version does
 not. Both heuristics have the same underlying failure mode — a method that is safe but
-does not carry a recognised prefix is silently treated as a mutating operation.
+does not carry a recognized prefix is silently treated as a mutating operation.
 
 ### CLI — no per-op confirm prompt or `--dry-run` generated
 
