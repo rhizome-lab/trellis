@@ -22,9 +22,6 @@
             clippy
             rustfmt
             cargo-expand
-            # Fast linker for incremental builds
-            mold
-            clang
             # JS tooling for docs
             bun
           ];
